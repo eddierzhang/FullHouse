@@ -1,0 +1,63 @@
+{
+  "id": "tantau-ground-with-stair-opening",
+  "label": "Tantau great room",
+  "source": "Photo-guided World Labs generation · approximate listing interior",
+  "splatUrl": "https://cdn.mint.gg/rad/cupertino-great-room-75d102ed1ec65cbc-lod.rad",
+  "colliderUrl": "https://cdn.mint.gg/worlds/cupertino-great-room-collider-f2bc2c892005c3d9.glb",
+  "splatTransform": {
+    "position": [
+      0,
+      1.2954,
+      0
+    ],
+    "quaternion": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "scale": 1.905
+  },
+  "colliderTransform": {
+    "position": [
+      0,
+      1.2954,
+      0
+    ],
+    "quaternion": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "scale": 1.905
+  },
+  "metricStatus": "unverified",
+  "camera": {
+    "position": [
+      0,
+      1.5,
+      0
+    ],
+    "target": [
+      0,
+      1.2,
+      -3
+    ]
+  },
+  "cutouts": [
+    {
+      "min": [
+        -4.908460969082654,
+        0.12,
+        -0.10791651245988532
+      ],
+      "max": [
+        -0.9484609690826535,
+        3.39,
+        2.532083487540115
+      ],
+      "yaw": -2.6179938779914944
+    }
+  ]
+}
